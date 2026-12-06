@@ -3,6 +3,18 @@
 		<element>cghidemeta</element>
 		<type>plugin</type>
 		<group>system</group>
+		<version>1.3.0</version>
+        <note>
+            <item>Update : 06/12/2026</item>
+        </note>
+        <change>
+            <item>Becomes a service provider</item>
+        </change>
+	</changelog>
+	<changelog>
+		<element>cghidemeta</element>
+		<type>plugin</type>
+		<group>system</group>
 		<version>1.2.0</version>
         <note>
             <item>Update : 15/10/2025</item>
