@@ -1,6 +1,6 @@
 <?php
 /**
- * @component     Plugin System CG Secure
+ * @component     Plugin System CG HideMeta
  * @license https://www.gnu.org/licenses/gpl-3.0.html GNU/GPL
  * @copyright (C) 2026 ConseilGouz. All Rights Reserved.
  * @author ConseilGouz

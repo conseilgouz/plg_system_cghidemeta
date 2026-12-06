@@ -1,7 +1,7 @@
 <?php
 /**
  * @package 	CG Hide Meta
- * @copyright 	(c) 2025 www.conseilgouz.com
+ * @copyright 	(c) 2026 www.conseilgouz.com
  * @license		GNU/GPL, https://www.gnu.org/licenses/gpl-3.0.html
  *
  */
@@ -30,7 +30,7 @@ final class Cghidemeta extends CMSPlugin implements SubscriberInterface
     
     function onAfterDispatch($event)
     {
-		$doc = Factory::getDocument();
+		$doc = Factory::getApplication()->getDocument();
 		$doc->setGenerator(''); // 	hide the meta tag generator for website 
 		header_remove('X-Powered-By');
 		header('X-Content-Type-Options: nosniff');

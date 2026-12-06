@@ -16,8 +16,8 @@ use Joomla\Filesystem\Folder;
 
 class plgsystemcghidemetaInstallerScript
 {
-	private $min_joomla_version      = '4.0.0';
-	private $min_php_version         = '8.0';
+	private $min_joomla_version      = '5.0.0';
+	private $min_php_version         = '8.2';
 	private $name                    = 'CG Hide Meta';
 	private $exttype                 = 'plugin';
 	private $extname                 = 'cghidemeta';
